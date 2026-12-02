@@ -11,16 +11,9 @@
 ?>
 <article id="post-<?php the_ID(); ?>" <?php post_class(); ?>>
 	<header class="entry-header">
-		<?php the_title('<h1 class="entry-title">', '</h1');
-		
-		//check for degree credentials
-		if (uri_modern_get_field('peoplecredentials')) { ?>
-			<p class="people-degree-credentials"><?php the_field('peoplecredentials'); ?></span>
-			<?php
-		}
-			?>
-
+		<?php the_title('<h1 class="entry-title">', '</h1'); ?>
 	</header><!-- .entry-header -->
+
 
 	<div class="entry-content">
 
@@ -30,7 +23,7 @@
 
 		<?php
 		// Check if there are any people-list items 
-		$field_names = ['peopletitle', 'peopledepartment', 'peoplephone', 'peoplefax', 'peopleemail', 'peoplemail', 'peopleurl', 'peoplegooglescholar', 'peopleresearchgate', 'peopleacceptingstudents'];
+		$field_names = ['peoplecredentials', 'peopletitle', 'peopledepartment', 'peoplephone', 'peoplefax', 'peopleemail', 'peoplemail', 'peopleurl', 'peoplegooglescholar', 'peopleresearchgate', 'peopleacceptingstudents'];
 
 		$people_list_items = [];
 
@@ -44,6 +37,12 @@
 		?>
 			<ul class="people-list">
 			<?php } ?>
+
+			<?php
+
+			if (uri_modern_get_field('peoplecredentials')) : ?>
+				<li class="people-credentials"><?php the_field('peoplecredentials'); ?></li>
+			<?php endif; ?>
 
 			<?php
 			if (uri_modern_get_field('peopletitle')) :
