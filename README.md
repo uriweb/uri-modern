@@ -9,6 +9,10 @@
 
 URI Modern is the primary WordPress theme for the University of Rhode Island, designed to unify the online brand and experience.
 
+## What's new in 4.1.9 
+
+Adds a display for non-degree credentials in a People record and enhances contrast for code examples in the Digital Strategy site. 
+
 ## What's new in 4.1.8 
 
 Edits the Apply link in the Action Bar.
@@ -100,6 +104,6 @@ composer require uriweb/uri-modern
 __Contributors:__ [bjcfuller](https://github.com/bjcfuller), [alexandragauss](https://github.com/alexandragauss), [johnpennypacker](https://github.com/johnpennypacker)  
 __Tags:__ themes  
 __Requires at least:__ 5.8  
-__Tested up to:__ 6.9.5 
-__Stable tag:__ 4.1.8  
+__Tested up to:__ 7.1.5 
+__Stable tag:__ 4.1.9  
 __License:__ [GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.html)
