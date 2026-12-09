@@ -111,7 +111,7 @@ a.code {
        background-color: #055ae3;
    }
    &.bool {
-       color: #0085ad;
+       color: 005670;
        white-space: pre-wrap;
    }
    &.string {
@@ -119,7 +119,7 @@ a.code {
        white-space: pre-wrap;
    }
    &.num {
-       color: #d86c00;
+       color: #A95019;
        white-space: pre-wrap;
    }
    &.attr {
@@ -152,7 +152,7 @@ a.code {
 	font-weight: normal;
 	color: #fff;
 	padding: 3px 8px;
-	background: #999;
+	background: #595959;
 	border-radius: 2px;
 	position: relative;
 	top: -4px;
@@ -483,16 +483,20 @@ a.code {
 
         padding: .5rem .2rem !important;
         font-size: 10px !important;
-        color: #aaa !important;
         background: none !important;
+        color: #000000;
 
         a {
 
-            color: #aaa !important;
+            text-decoration: underline;
+            color: #000000;
+            text-underline-offset: 2px;
 
             &:hover,
             &:focus {
-                color: #666 !important;
+                color: $link !important;
+                text-decoration: underline $link;
+                text-underline-offset: 2px;
             }
 
         } // a
